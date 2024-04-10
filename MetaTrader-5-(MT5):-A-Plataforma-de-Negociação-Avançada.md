@@ -8,7 +8,7 @@ O MT5 possui uma série de recursos avançados que o tornam uma escolha popular 
 
 1. Negociação Multimercado
 
-Com o MT5, os traders podem acessar uma variedade de (Mercados Financeiros[Mercado Financeiro](https://forexbinarias.com), incluindo Forex, ações, futuros e CFDs. Isso permite uma diversificação eficaz da carteira e a oportunidade de explorar diferentes oportunidades de investimento.
+Com o MT5, os traders podem acessar uma variedade de Mercados Financeiros[Forex](https://forexbinarias.com), incluindo Forex, ações, futuros e CFDs. Isso permite uma diversificação eficaz da carteira e a oportunidade de explorar diferentes oportunidades de investimento.
 
 2. Análise Técnica Avançada
 
